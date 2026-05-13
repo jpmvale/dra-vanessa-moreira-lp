@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# production
+build/
+
+# vercel
+.vercel
+
+# env files
+.env*
+!.env.example
+
+# debug
+npm-debug.log*
+
+# misc
+.DS_Store
+*.pem
+*:Zone.Identifier
+
+# claude code local settings
+.claude/
